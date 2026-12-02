@@ -15,13 +15,6 @@ def show_total():
     total = sum(expense['amount'] for expense in expenses)
     print(f"Total expenses: ${total:.2f}")
 
-def show_average():
-    if not expenses:
-        print("No expenses to calculate average.")
-        return
-    total = sum(expense['amount'] for expense in expenses)
-    average = total / len(expenses)
-    print(f"Average expense: ${average:.2f}")
 
 def delete_expense():
     if not expenses:
